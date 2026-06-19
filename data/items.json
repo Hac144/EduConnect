@@ -1,0 +1,16 @@
+[
+    {
+        "name": "Physics Notes",
+        "type": "Donate",
+        "price": 0,
+        "location": "Madurai",
+        "id": 1
+    },
+    {
+        "name": "Harsh C",
+        "price": "345",
+        "location": "Trichy, TamilNadu",
+        "type": "Sell",
+        "id": 2
+    }
+]
